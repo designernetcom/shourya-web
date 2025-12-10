@@ -23,7 +23,7 @@ FACEBOOK: https://www.facebook.com/themefisher
 ================================================== */
 body {
   background: #fff;
-  color: #555;
+  color: #3b3b3b;
 }
 
 body,
@@ -32,7 +32,8 @@ p {
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased !important;
   line-height: 26px;
-  font-size: 15px;
+  font-size: 16px;
+  
   
 }
 
@@ -689,15 +690,15 @@ ul.top-info li p.info-text {
 
 @media (max-width: 1095px) {
   .header-one .navbar-collapse {
-    padding-left: 275px;
+    padding-left: 0px;
   }
 }
 
-@media (max-width: 1200px) {
+/* @media (max-width: 1200px) {
   .header-one .navbar-collapse {
     padding-left: 275px;
   }
-}
+} */
 
 
     .navbar-expand-lg .navbar-nav .nav-link {
@@ -1873,11 +1874,11 @@ ul.navbar-nav > li.header-get-a-quote:hover > a:after {
   margin-top: 2px;
 }
 
-.ts-service-info {
+/* .ts-service-info {
   margin-left: 30px;
-}
+} */
 .ts-service-info h3 {
-  font-size: 16px;
+  font-size: 20px;
 }
 .ts-service-info .learn-more {
   text-transform: uppercase;
@@ -2113,6 +2114,7 @@ ul.navbar-nav > li.header-get-a-quote:hover > a:after {
 }
 .accordion-group .card-body {
   padding: 15px 20px;
+  text-align: justify;
 }
 .accordion-group .card-body img {
   max-width: 100px;
@@ -2404,7 +2406,7 @@ img.testimonial-thumb {
 }
 
 .latest-post .post-body {
-  padding: 20px 3px 5px;
+  padding: 20px 10px 5px;
 }
 
 /* Footer
@@ -3700,8 +3702,8 @@ label {
 }
 
 .director-heading {
-    font-size: 32px;
-    margin-bottom: 15px;
+    font-size: 35px;
+    margin-bottom: 30px;
     font-weight: 700;
     position: relative;
 }
@@ -3720,9 +3722,10 @@ label {
 
 /* Text */
 .director-content p {
-    font-size: 16px;
+    font-size: 20px;
     line-height: 1.6;
     margin-bottom: 10px;
+    text-align: justify;
 }
 
 /* Animation Keyframes */
