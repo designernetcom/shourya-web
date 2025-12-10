@@ -141,7 +141,7 @@
                     </div>
                   </li>
                   <li class="header-get-a-quote">
-                    <a class="btn btn-primary" href="#">Get A Quote</a>
+                    <a class="btn btn-primary" href="contact.html">Get A Quote</a>
                   </li>
                 </ul><!-- Ul end -->
             </div><!-- header right end -->
@@ -256,7 +256,7 @@
         <div class="row">
           <div class="col-lg-12">
               <div class="banner-heading">
-                <h1 class="banner-title">Contact</h1>
+                <!-- <h1 class="banner-title">Contact</h1> -->
                 <!-- <nav aria-label="breadcrumb">
                     <ol class="breadcrumb justify-content-center">
                       <li class="breadcrumb-item"><a href="#">Home</a></li>
@@ -272,110 +272,159 @@
 </div><!-- Banner area end --> 
 
 <section id="main-container" class="main-container">
+  
   <div class="container">
 
+    <!-- Section Title -->
     <div class="row text-center">
       <div class="col-12">
         <h2 class="section-title">Reaching our Office</h2>
         <h3 class="section-sub-title">Find Our Location</h3>
       </div>
     </div>
-    <!--/ Title row end -->
 
     <div class="row">
-      <div class="col-md-4">
-        <div class="ts-service-box-bg text-center h-100">
-          <span class="ts-service-icon icon-round">
-            <i class="fas fa-map-marker-alt mr-0"></i>
-          </span>
-          <div class="ts-service-box-content">
-            <h4>Visit Our Office</h4>
-            <p>PUNE</p>
-          </div>
-        </div>
-      </div><!-- Col 1 end -->
 
-      <div class="col-md-4">
-        <div class="ts-service-box-bg text-center h-100">
-          <span class="ts-service-icon icon-round">
-            <i class="fa fa-envelope mr-0"></i>
-          </span>
-          <div class="ts-service-box-content">
-            <h4>Email Us</h4>
-            <p>shouryaconstruction.2929@gmail.com <br>
+      
 
-hr.shouryaconstruction@gmail.com</p>
-          </div>
-        </div>
-      </div><!-- Col 2 end -->
-
-      <div class="col-md-4">
-        <div class="ts-service-box-bg text-center h-100">
-          <span class="ts-service-icon icon-round">
-            <i class="fa fa-phone-square mr-0"></i>
-          </span>
-          <div class="ts-service-box-content">
-            <h4>Call Us</h4>
-            <p>+91 70287 32020 <br>
-+91 90219 43064</p>
-          </div>
-        </div>
-      </div><!-- Col 3 end -->
-
-    </div><!-- 1st row end -->
-
-    <div class="gap-60"></div>
-
-    <div class="google-map">
-      <div id="map" class="map" data-latitude="40.712776" data-longitude="-74.005974" data-marker="images/marker.png" data-marker-name="Constra"></div>
+      <!-- LEFT SIDE: CONTACT DETAILS -->
+      <!-- LEFT SIDE: CONTACT DETAILS (Card Style) -->
+<div class="col-md-6">
+<h3 class="column-title">Contact Us</h3>
+  <!-- Address Card -->
+  <div class="contact-card d-flex align-items-center mb-4 p-3">
+    <div class="icon-box">
+      <i class="fas fa-map-marker-alt"></i>
     </div>
+    <div class="info-box">
+      <h4 class="title">Visit Our Office</h4>
+      <p class="text">PUNE</p>
+    </div>
+  </div>
 
-    <div class="gap-40"></div>
+  <!-- Email Card -->
+  <div class="contact-card d-flex align-items-center mb-4 p-3">
+    <div class="icon-box">
+      <i class="fa fa-envelope"></i>
+    </div>
+    <div class="info-box">
+      <h4 class="title">Email Us</h4>
+      <p class="text">
+       <a href="mailto:shouryaconstruction.2929@gmail.com">shouryaconstruction.2929@gmail.com</a><br>
+    <a href="mailto:hr.shouryaconstruction@gmail.com">hr.shouryaconstruction@gmail.com</a>
+      </p>
+    </div>
+  </div>
 
-    <div class="row">
-      <div class="col-md-12">
+  <!-- Phone Card -->
+  <div class="contact-card d-flex align-items-center mb-4 p-3">
+    <div class="icon-box">
+      <i class="fa fa-phone-square"></i>
+    </div>
+    <div class="info-box">
+      <h4 class="title">Call Us</h4>
+      <p class="text"> Phone no. -
+        <a href="tel:+917028732020">+91 70287 32020</a> | 
+    <a href="tel:+919021943064">+91 90219 43064</a>
+      </p>
+      <p class="text"> Landline no. -
+       <a href="tel:02246642020">022 4664 2020</a> | 
+    <a href="tel:02246642929">022 4664 2929</a>
+      </p>
+    </div>
+  </div>
+
+</div>
+<!-- Col-md-6 End -->
+
+
+      <!-- RIGHT SIDE: INQUIRY FORM -->
+      <div class="col-md-6">
+
         <h3 class="column-title">Get in Touch</h3>
-        <!-- contact form works with formspree.io  -->
-        <!-- contact form activation doc: https://docs.themefisher.com/constra/contact-form/ -->
+
         <form id="contact-form" action="#" method="post" role="form">
           <div class="error-container"></div>
-          <div class="row">
-            <div class="col-md-4">
-              <div class="form-group">
-                <label>Name</label>
-                <input class="form-control form-control-name" name="name" id="name" placeholder="" type="text" required>
-              </div>
-            </div>
-            <div class="col-md-4">
-              <div class="form-group">
-                <label>Email</label>
-                <input class="form-control form-control-email" name="email" id="email" placeholder="" type="email"
-                  required>
-              </div>
-            </div>
-            <div class="col-md-4">
-              <div class="form-group">
-                <label>Subject</label>
-                <input class="form-control form-control-subject" name="subject" id="subject" placeholder="" required>
-              </div>
-            </div>
+
+          <div class="form-group">
+            <label>Name</label>
+            <input class="form-control" name="name" id="name" type="text" required>
           </div>
+
+          <div class="form-group">
+            <label>Email</label>
+            <input class="form-control" name="email" id="email" type="email" required>
+          </div>
+
+          <div class="form-group">
+            <label>Subject</label>
+            <input class="form-control" name="subject" id="subject" type="text" required>
+          </div>
+
           <div class="form-group">
             <label>Message</label>
-            <textarea class="form-control form-control-message" name="message" id="message" placeholder="" rows="10"
-              required></textarea>
+            <textarea class="form-control" name="message" id="message" rows="8" required></textarea>
           </div>
-          <div class="text-right"><br>
+
+          <div class="text-right">
             <button class="btn btn-primary solid blank" type="submit">Send Message</button>
           </div>
         </form>
-      </div>
 
-    </div><!-- Content row -->
-  </div><!-- Conatiner end -->
-</section><!-- Main container end -->
+      </div><!-- Col-md-6 End -->
+
+    </div><!-- Row End -->
+
+  </div><!-- Container End -->
+</section>
+
+
+<!-- Main container end -->
 
 <style>
+
+.contact-card {
+  background: #000000cc;  /* Black background */
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0px 3px 10px rgba(255, 255, 255, 0.1);
+  transition: 0.3s ease;
+  color: #fff; /* White text */
+}
+
+.contact-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 6px 18px rgba(255, 255, 255, 0.2);
+}
+
+.icon-box {
+  width: 60px;
+  height: 60px;
+  background: #ffffff;  /* White circle */
+  color: #000000cc;          /* Icon color */
+  border-radius: 50%;
+  font-size: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 20px;
+}
+
+.info-box .title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #fff; /* White heading */
+}
+
+.info-box .text {
+  margin: 0;
+  color: #ddd; /* Light grey text */
+  font-size: 15px;
+}
+
+
+
+
   .footer-main {
   position: relative;
   padding: 60px 0;
@@ -405,7 +454,7 @@ hr.shouryaconstruction@gmail.com</p>
       <div class="container">
         <div class="row justify-content-between">
           <div class="col-lg-4 col-md-6 footer-widget footer-about">
-            <h3 class="widget-title">About Us</h3>
+            <!-- <h3 class="widget-title">About Us</h3> -->
             <img loading="lazy" width="200px" class="footer-logo" src="img/shourya_construction_logo.png" alt="Constra">
             <p style="text-align: justify;">Shourya Construction and Pranali Enterprises, founded in 2018, is a trusted Belapur-based firm delivering quality, reliability, and timely project execution with a strong customer-focused approach.</p>
             <div class="footer-social">
